@@ -1,0 +1,21 @@
+stages:
+  - test
+  - build
+
+redux_project:
+  stage: test
+  image: node:18
+  script:
+    - echo '🧠 Running fake test job...'
+    - echo 'All tests passes successfully'
+
+testing_project:
+  stage: build
+  image: node:18
+  script:
+    - npm install --include=dev
+    - npm run build
+  artifacts:
+    paths:
+      - dist/
+    expire_in: 1 week

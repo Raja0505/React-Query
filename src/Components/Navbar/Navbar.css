@@ -1,0 +1,29 @@
+.navbarList ul{
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+}
+
+.navbarList li{
+    margin-right: 20px;
+    margin-top: 20px;
+}
+
+.navbarList li a{
+    text-decoration: none;
+    font-size: 18px;
+    color: rgb(37, 35, 35);
+}
+
+.navbarList li:last-child{
+    margin-right: 0;
+}
+
+.activated{
+    background: burlywood;
+    padding: 5px;
+    border-radius: 6px;
+}
+
