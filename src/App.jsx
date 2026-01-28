@@ -4,6 +4,7 @@ import { Home,AboutUs,ContactUs,Products,Admin,NotFound,SingleProduct,Seller, Sa
  const App = ()=>{
   return (
     <>
+    <t1>Working on Query</t1>
     <Navbar/>
     <Routes>
       <Route path="/" element={<Home/>} />
